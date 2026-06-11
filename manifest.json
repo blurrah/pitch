@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "DJ Pitch Fader for YouTube",
+  "version": "1.0.0",
+  "description": "True DJ-deck pitch control for YouTube: speed and pitch move together, like a turntable or CDJ — not YouTube's rushed time-stretch.",
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*", "*://music.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
